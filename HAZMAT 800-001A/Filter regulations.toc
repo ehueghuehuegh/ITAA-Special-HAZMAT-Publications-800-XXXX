@@ -16,4 +16,4 @@
 \contentsline {subsection}{\numberline {4.1}Copyright}{9}{}%
 \contentsline {subsection}{\numberline {4.2}Sources}{9}{}%
 \contentsline {subsubsection}{\numberline {4.2.1}Links}{9}{}%
-\contentsline {subsubsection}{\numberline {4.2.2}People}{9}{}%
+\contentsline {subsubsection}{\numberline {4.2.2}Credits}{9}{}%
