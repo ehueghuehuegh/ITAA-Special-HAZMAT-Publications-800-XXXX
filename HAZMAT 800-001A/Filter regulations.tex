@@ -1,4 +1,5 @@
 \documentclass[a4paper, 12pt, oneside]{article}
+\usepackage[dvipsnames]{xcolor}
 \usepackage{array}
 \usepackage{etaremune}
 \usepackage{amsmath}
@@ -13,9 +14,14 @@
 \usepackage{wrapfig}
 \usepackage[table]{xcolor}
 \usepackage{fancyhdr}
+\usepackage{pgfplots}
+\usepackage{nicematrix}
 
 
 \begin{document}
+	\renewcommand{\arraystretch}{1.2}
+	\definecolor{main}{rgb}{0.8, 0.9, 0.999}
+	\pagecolor{main}
 	\thispagestyle{empty}
 	{\raggedleft
 	{\large \textbf{ITAA Special HAZMAT Publication 800-001A}}\\\rule{\textwidth}{3pt} \-
@@ -24,7 +30,7 @@
 	\begin{figure}[b]
 		\caption*{\rule{\textwidth}{2pt}}
 		\includegraphics[width=2cm, height=2cm]{D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra}
-		\tiny \caption*{| v2.0.4 |}
+		\tiny \caption*{| v2.1.0 |}
 	\end{figure}
 	
 	\newpage
@@ -35,26 +41,30 @@
 	Nothing in this publication shall be released to the general public, as it is confidential. \\ \-\vfill 
 	\centering \large Institution for Technological Action and Advocacy \\
 	Special HAZMAT Publication 800-001A \\ \- \\\normalsize
-	\begin{tabular}{>{\columncolor{lightgray}}c}
+	\begin{center}
+	\addtolength{\leftskip} {-0.8cm}
+	\begin{tabular}{|c|} \hline
 		Certain commercial entities, equipment, or materials may be identified in this document \\ 
 		in order to describe an experimental procedure or concept adequately. \\ 
 		Such identification is not intended to imply recommendation or endorsement by ITAA, \\
 		nor is it intended to imply that the entities, materials, or equipment are \\
-		necessarily the best available for the purpose.\\
-	\end{tabular} \\ \-\\
+		necessarily the best available for the purpose.\\\hline
+	\end{tabular} \\\-\\
+	\end{center}
 	\textbf{Comments on this publication may be submitted to:} \\
-	the Board of Directors \\ 
-	The Administrator (with permission)\\ \-\\
+	The Board of Directors \\ 
+	The Administrator (Given permission)\\ \-\\
 	
 	\newpage
 	\pagestyle{fancy}
 	
-	\fancyhead[L]{ITAA SP HAZ 800-001A} \-\\
+	\fancyhead[L]{ITAA SP HAZ 800-001A}
+	\fancyhead[C]{v2.1.0}
 	\centering \large \textbf{Abstract} \\\raggedright \normalsize \-\\
 	This regulation document is intended to serve hazmat units within the Superstructure, and to adapt to newer technologies now available, along with increased relative safety standards. This Special Publication (SP) is the first one of its kind, but will be iterated on.\\ \-\\\mbox{ }
 	
 	\centering \large \textbf{Keywords} \\\raggedright \normalsize \-\\
-	confidentiality; critical infrastructure; Administrative directives; mandates; policy; standards. \\ \-\\\mbox{ }
+	confidentiality; critical infrastructure; Administrative directives; mandates; policy; standards; confidential. \\ \-\\\mbox{ }
 	
 	\centering \large \textbf{Acknowledgments} \\\raggedright \normalsize \-\\
 	The author wishes to thank those colleagues who ensured this regulation didn't sink miles below standard. The author also wishes to  gratefully acknowledge and appreciate the many comments from the public and private sectors whose 'thoughtful' and 'constructive' comments improved the quality and usefulness of this publication.
@@ -198,6 +208,7 @@
 	\newpage
 			
 	\section{Other}\-\\
+		Inspired by EN 2016/425
 		\subsection{Copyright}
 		These fictional fan documents of the White Knuckle universe may not be:
 		redistributed, changed or used for commercially without explicit permission 
@@ -206,18 +217,18 @@
 		© 2026 moron\_notification, All rights reserved.
 		\subsection{Sources}
 			\subsubsection{Links}
-				\url{https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175A.pdf}i (helped in document construction, also borrowed some text to reformat)n run
-				\url{https://whiteknuckle.miraheze.org/wiki/White_Knuckle_Wiki} (bery goodies game, go play it, this is a fan-document for wuckle anyways) \\ \-\\
+				\url{https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175A.pdf}i (helped in document construction, also borrowed some text to reformat)
+				\url{https://whiteknuckle.miraheze.org/wiki/White_Knuckle_Wiki} (bery goodies game, go play it, this is a fan-document for wuckle anyways) \\
 			\subsubsection{Credits}
 				lizuwubeth (xmatyo5) | [Critic] \\
 				Wold (wold123) | [Moral Help] \\
 				JB-20 (joyousbicycle20) | [Quality Assurance] \\
 				gkugfk3 (gkugfk3) | [Quality Assurance] \\
-				wuckle community | [Big grammar checks] \\
+				wuckle community | [Quality Assurance] \\
 	\begin{figure}[b]
 		\centering
 		\includegraphics[width=5cm, height=5cm]{D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/itaa2}
-		\caption*{TAKE YOUR COGNITIVOL}
+		\caption*\bf{{TAKE YOUR COGNITIVOL}}
 	\end{figure}
 	
-\end{document}
+\end{document} do you ever wonder, why?
