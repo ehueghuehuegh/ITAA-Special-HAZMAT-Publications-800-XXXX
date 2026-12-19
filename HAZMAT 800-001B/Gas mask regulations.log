@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 21:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 21:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -882,39 +882,163 @@ Package: subfigure 2002/07/30 v2.1.4 subfigure package
 \subfig@top=\skip100
 \subfig@bottom=\skip101
 )
-\@quotelevel=\count471
-\@quotereset=\count472
+(D:\3LaTeX\tex/latex/graphics\dvipsnam.def
+File: dvipsnam.def 2026-06-26 v3.0m Driver-dependent file (DPC,SPQR)
+)
+(D:\3LaTeX\tex/latex/nicematrix\nicematrix.sty
+Package: nicematrix 2026/11/18 v7.13a Enhanced arrays with the help of PGF/TikZ
+
+\l__nicematrix_tmpc_dim=\dimen318
+\l__nicematrix_tmpd_dim=\dimen319
+\l__nicematrix_tmpc_int=\count471
+\g__nicematrix_env_int=\count472
+\l__nicematrix_the_array_box=\box70
+\g__nicematrix_NiceMatrixBlock_int=\count473
+\g__nicematrix_notes_caption_int=\count474
+\l__nicematrix_columns_width_dim=\dimen320
+\l__nicematrix_col_width_dim=\dimen321
+\g__nicematrix_row_total_int=\count475
+\g__nicematrix_col_total_int=\count476
+\g__nicematrix_last_row_node_int=\count477
+\l__nicematrix_key_nb_rows_int=\count478
+\g__nicematrix_blocks_wd_dim=\dimen322
+\g__nicematrix_blocks_ht_dim=\dimen323
+\g__nicematrix_blocks_dp_dim=\dimen324
+\l__nicematrix_width_dim=\dimen325
+\l__nicematrix_tabular_width_dim=\dimen326
+\l__nicematrix_rule_width_before_dim=\dimen327
+\l__nicematrix_rule_width_after_dim=\dimen328
+\l__nicematrix_old_iRow_int=\count479
+\l__nicematrix_old_jCol_int=\count480
+\l__nicematrix_X_columns_dim=\dimen329
+\l__nicematrix_x_initial_dim=\dimen330
+\l__nicematrix_y_initial_dim=\dimen331
+\l__nicematrix_x_final_dim=\dimen332
+\l__nicematrix_y_final_dim=\dimen333
+\g__nicematrix_dp_row_zero_dim=\dimen334
+\g__nicematrix_ht_row_zero_dim=\dimen335
+\g__nicematrix_ht_row_one_dim=\dimen336
+\g__nicematrix_dp_ante_last_row_dim=\dimen337
+\g__nicematrix_ht_last_row_dim=\dimen338
+\g__nicematrix_dp_last_row_dim=\dimen339
+\l__nicematrix_l_dim=\dimen340
+\g__nicematrix_width_last_col_dim=\dimen341
+\g__nicematrix_width_first_col_dim=\dimen342
+\l__nicematrix_multiplicity_int=\count481
+\g__nicematrix_ddots_int=\count482
+\g__nicematrix_iddots_int=\count483
+\g__nicematrix_delta_x_one_dim=\dimen343
+\g__nicematrix_delta_y_one_dim=\dimen344
+\g__nicematrix_delta_x_two_dim=\dimen345
+\g__nicematrix_delta_y_two_dim=\dimen346
+\l__nicematrix_row_min_int=\count484
+\l__nicematrix_row_max_int=\count485
+\l__nicematrix_col_min_int=\count486
+\l__nicematrix_col_max_int=\count487
+\l__nicematrix_initial_i_int=\count488
+\l__nicematrix_initial_j_int=\count489
+\l__nicematrix_final_i_int=\count490
+\l__nicematrix_final_j_int=\count491
+\l__nicematrix_segment_start_int=\count492
+\l__nicematrix_segment_end_int=\count493
+\g__nicematrix_static_num_of_col_int=\count494
+\g__nicematrix_block_box_int=\count495
+\l__nicematrix_first_row_int=\count496
+\l__nicematrix_first_col_int=\count497
+\l__nicematrix_last_row_int=\count498
+\l__nicematrix_last_col_int=\count499
+\c@tabularnote=\count500
+\g__nicematrix_tabularnote_int=\count501
+\c@nicematrix_draft=\count502
+\l__nicematrix_xdots_inter_dim=\dimen347
+\l__nicematrix_xdots_shorten_start_dim=\dimen348
+\l__nicematrix_xdots_shorten_end_dim=\dimen349
+\l__nicematrix_number_of_dots_int=\count503
+\l__nicematrix_xdots_radius_dim=\dimen350
+\l__nicematrix_width_of_false_dim=\dimen351
+\l__nicematrix_brace_shift_dim=\dimen352
+\l__nicematrix_trees_line_width_dim=\dimen353
+\l__nicematrix_trees_rounded_corners_dim=\dimen354
+\l__nicematrix_tab_rounded_corners_dim=\dimen355
+\l__nicematrix_cell_space_top_limit_dim=\dimen356
+\l__nicematrix_cell_space_bottom_limit_dim=\dimen357
+\l__nicematrix_left_margin_dim=\dimen358
+\l__nicematrix_right_margin_dim=\dimen359
+\l__nicematrix_extra_left_margin_dim=\dimen360
+\l__nicematrix_extra_right_margin_dim=\dimen361
+\c__nicematrix_max_l_dim=\dimen362
+\l__nicematrix_rounded_corners_dim=\dimen363
+\l__nicematrix_position_int=\count504
+\l__nicematrix_start_int=\count505
+\l__nicematrix_end_int=\count506
+\l__nicematrix_line_width_dim=\dimen364
+\l__nicematrix_xoffset_dim=\dimen365
+\l__nicematrix_yoffset_dim=\dimen366
+\l__nicematrix_submatrix_extra_height_dim=\dimen367
+\l__nicematrix_submatrix_left_xshift_dim=\dimen368
+\l__nicematrix_submatrix_right_xshift_dim=\dimen369
+\l__nicematrix_brace_yshift_dim=\dimen370
+)
+(D:\3LaTeX\tex/latex/background\background.sty
+Package: background 2014/03/04 v2.1 background material
+
+(D:\3LaTeX\tex/latex/everypage\everypage.sty
+Package: everypage 2020/10/17 R2.0b Hooks to run on every page
+
+
+Package everypage Warning: Functionality similar to this package has recently
+(everypage)                been implemented in LaTeX. This package is now in
+(everypage)                legacy status.
+(everypage)                Please, don't use it in new documents and packages.
+
+
+Package everypage Warning: You appear to be running a version of LaTeX
+(everypage)                providing the new functionality.
+(everypage)                Doing the best to deliver the original `everypage`
+(everypage)                interface on top of it. Strict equivalence is
+(everypage)                not possible, breakage may occur.
+(everypage)                If truly needed, Use `everypage-1x` to force the
+(everypage)                loading of an older code base.
+
+) (D:\3LaTeX\tex/latex/tools\afterpage.sty
+Package: afterpage 2026/10/19 v1.09 After-Page Package (DPC)
+\AP@output=\toks44
+\AP@partial=\box71
+\AP@footins=\box72
+))
+\@quotelevel=\count507
+\@quotereset=\count508
  (Gas mask regulations.aux)
 \openout1 = `"Gas mask regulations.aux"'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 24.
+LaTeX Font Info:    ... okay on input line 24.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 24.
+LaTeX Font Info:    ... okay on input line 24.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 24.
+LaTeX Font Info:    ... okay on input line 24.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 24.
+LaTeX Font Info:    ... okay on input line 24.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 24.
+LaTeX Font Info:    ... okay on input line 24.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 24.
+LaTeX Font Info:    ... okay on input line 24.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 24.
+LaTeX Font Info:    ... okay on input line 24.
 
 (D:\3LaTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count473
-\scratchdimen=\dimen318
-\scratchbox=\box70
-\nofMPsegments=\count474
-\nofMParguments=\count475
-\everyMPshowfont=\toks44
-\MPscratchCnt=\count476
-\MPscratchDim=\dimen319
-\MPnumerator=\count477
-\makeMPintoPDFobject=\count478
-\everyMPtoPDFconversion=\toks45
+\scratchcounter=\count509
+\scratchdimen=\dimen371
+\scratchbox=\box73
+\nofMPsegments=\count510
+\nofMParguments=\count511
+\everyMPshowfont=\toks45
+\MPscratchCnt=\count512
+\MPscratchDim=\dimen372
+\MPnumerator=\count513
+\makeMPintoPDFobject=\count514
+\everyMPtoPDFconversion=\toks46
 ) (D:\3LaTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -938,8 +1062,8 @@ Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file '"Gas mask regulations".bbl' not found.
 
 No file "Gas mask regulations".bbl.
-Package biblatex Info: Reference section=0 on input line 21.
-Package biblatex Info: Reference segment=0 on input line 21.
+Package biblatex Info: Reference section=0 on input line 24.
+Package biblatex Info: Reference segment=0 on input line 24.
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -982,23 +1106,31 @@ Package caption Info: End \AtBeginDocument code.
 Package pgfplots Warning: running in backwards compatibility mode (unsuitable t
 ick labels; missing features). Consider writing \pgfplotsset{compat=1.18} into 
 your preamble.
- on input line 21.
+ on input line 24.
 
+\c__nicematrix_shift_Ldots_last_row_dim=\dimen373
+\c__nicematrix_innersep_middle_dim=\dimen374
 <D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png, id=4, 48.18p
 t x 48.18pt>
 File: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png Graphic 
 file (type png)
 <use D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png>
 Package pdftex.def Info: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/imag
-es/sra.png  used on input line 30.
+es/sra.png  used on input line 38.
 (pdftex.def)             Requested size: 56.90553pt x 56.90553pt.
-[1
+[1{C:/Users/akos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}
 
-{C:/Users/akos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <D:/4TeX/ITAA-
-Special-HAZMAT-Publications-800-XXXX/images/sra.png>]
-Overfull \hbox (47.94438pt too wide) in paragraph at lines 42--48
- [][] 
+ <D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png>]
+Overfull \hbox (25.98209pt too wide) in paragraph at lines 53--59
+ [] 
  []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [2]
 
@@ -1037,22 +1169,22 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [6]
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 122--122
-[]|\OT1/cmr/m/n/12 Types| 
- []
-
-
-Overfull \hbox (30.44466pt too wide) in paragraph at lines 123--123
-[]|[]| 
- []
-
-
 Overfull \hbox (2.61916pt too wide) in paragraph at lines 132--132
 []|\OT1/cmr/m/n/12 Types| 
  []
 
 
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 156--156
+Overfull \hbox (30.44466pt too wide) in paragraph at lines 133--133
+[]|[]| 
+ []
+
+
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 142--142
+[]|\OT1/cmr/m/n/12 Types| 
+ []
+
+
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 166--166
 []|\OT1/cmr/m/n/12 Types| 
  []
 
@@ -1087,7 +1219,7 @@ File: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/headmeasure.jpeg
 <use D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/headmeasure.jpeg>
 
 Package pdftex.def Info: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/imag
-es/headmeasure.jpeg  used on input line 176.
+es/headmeasure.jpeg  used on input line 186.
 (pdftex.def)             Requested size: 150.00844pt x 100.00333pt.
 
 
@@ -1102,7 +1234,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 <../images/itaa2.png, id=45, 1084.05pt x 1082.0425pt>
 File: ../images/itaa2.png Graphic file (type png)
 <use ../images/itaa2.png>
-Package pdftex.def Info: ../images/itaa2.png  used on input line 196.
+Package pdftex.def Info: ../images/itaa2.png  used on input line 207.
 (pdftex.def)             Requested size: 142.25475pt x 142.25548pt.
 
 
@@ -1123,13 +1255,13 @@ Package logreq Info: Writing requests to '"Gas mask regulations".run.xml'.
  )
 (\end occurred inside a group at level 1)
 
-### simple group (level 1) entered at line 24 ({)
+### simple group (level 1) entered at line 32 ({)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 34521 strings out of 467230
- 829540 string characters out of 5417721
- 1818595 words of memory out of 5000000
- 63545 multiletter control sequences out of 15000+600000
+ 37502 strings out of 467230
+ 931702 string characters out of 5417721
+ 1910893 words of memory out of 5000000
+ 66508 multiletter control sequences out of 15000+600000
  635181 words of font info for 63 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,14n,117p,761b,850s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1139,7 +1271,7 @@ LaTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><D:/3LaTeX/fonts/type1/public/a
 msfonts/cm/cmr10.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><D:/3L
 aTeX/fonts/type1/public/amsfonts/cm/cmsl12.pfb><D:/3LaTeX/fonts/type1/public/am
 sfonts/cm/cmsy10.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on "Gas mask regulations.pdf" (11 pages, 677022 bytes).
+Output written on "Gas mask regulations.pdf" (11 pages, 679507 bytes).
 PDF statistics:
  87 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)

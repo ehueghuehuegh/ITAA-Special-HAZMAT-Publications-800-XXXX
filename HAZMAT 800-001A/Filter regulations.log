@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 21:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 21:57
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1066,15 +1066,22 @@ File: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png Graphic
 file (type png)
 <use D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png>
 Package pdftex.def Info: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/imag
-es/sra.png  used on input line 32.
+es/sra.png  used on input line 35.
 (pdftex.def)             Requested size: 56.90553pt x 56.90553pt.
 [1
 
 {C:/Users/akos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <D:/4TeX/ITAA-
 Special-HAZMAT-Publications-800-XXXX/images/sra.png>]
-Overfull \hbox (25.98209pt too wide) in paragraph at lines 46--52
+Overfull \hbox (25.98209pt too wide) in paragraph at lines 50--56
  [] 
  []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [2]
 
@@ -1113,12 +1120,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [6]
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 118--118
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 119--119
 []|\OT1/cmr/m/n/12 Types| 
  []
 
 
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 136--136
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 137--137
 []|\OT1/cmr/m/n/12 Types| 
  []
 
@@ -1130,23 +1137,18 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [7]
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 154--154
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 155--155
 []|\OT1/cmr/m/n/12 Types| 
  []
 
 
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 163--163
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 164--164
 []|\OT1/cmr/m/n/12 Types| 
  []
 
 
-Overfull \hbox (4.39775pt too wide) in paragraph at lines 164--164
+Overfull \hbox (4.39775pt too wide) in paragraph at lines 165--165
 []|\OT1/cmr/m/n/12 Omni(Combined)| 
- []
-
-
-Overfull \hbox (2.71083pt too wide) in paragraph at lines 164--165
-[]|\OT1/cmr/m/n/12 Hi/Lo| 
  []
 
 
@@ -1160,7 +1162,12 @@ Overfull \hbox (2.71083pt too wide) in paragraph at lines 166--167
  []
 
 
-Overfull \hbox (2.71083pt too wide) in paragraph at lines 167--167
+Overfull \hbox (2.71083pt too wide) in paragraph at lines 167--168
+[]|\OT1/cmr/m/n/12 Hi/Lo| 
+ []
+
+
+Overfull \hbox (2.71083pt too wide) in paragraph at lines 168--168
 []|\OT1/cmr/m/n/12 Hi/Lo| 
  []
 
@@ -1186,7 +1193,7 @@ File: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/itaa2.png Graphi
 c file (type png)
 <use D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/itaa2.png>
 Package pdftex.def Info: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/imag
-es/itaa2.png  used on input line 230.
+es/itaa2.png  used on input line 232.
 (pdftex.def)             Requested size: 142.25475pt x 142.25548pt.
 
 
@@ -1205,11 +1212,7 @@ L3 programming layer <2026-11-26>
 Package logreq Info: Writing requests to '"Filter regulations".run.xml'.
 \openout1 = `"Filter regulations.run.xml"'.
 
- )
-(\end occurred inside a group at level 1)
-
-### simple group (level 1) entered at line 26 ({)
-### bottom level 
+ ) 
 Here is how much of TeX's memory you used:
  36516 strings out of 467230
  904904 string characters out of 5417721
@@ -1218,14 +1221,14 @@ Here is how much of TeX's memory you used:
  636024 words of font info for 66 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,12n,117p,741b,850s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\akos\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/e
-c/dpi600\tcrm1095.pk><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><D:/3
-LaTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><D:/3LaTeX/fonts/type1/public/am
-sfonts/cm/cmr10.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><D:/3La
-TeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><D:/3LaTeX/fonts/type1/public/amsfo
-nts/cm/cmsl12.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><D:/3LaTe
-X/fonts/type1/public/amsfonts/cm/cmtt10.pfb>
-Output written on "Filter regulations.pdf" (10 pages, 691996 bytes).
+ <C:\Users\akos\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1
+095.pk><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><D:/3LaTeX/fonts/ty
+pe1/public/amsfonts/cm/cmmi8.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmr1
+0.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><D:/3LaTeX/fonts/type
+1/public/amsfonts/cm/cmr8.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmsl12.
+pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><D:/3LaTeX/fonts/type1/
+public/amsfonts/cm/cmtt10.pfb>
+Output written on "Filter regulations.pdf" (10 pages, 692281 bytes).
 PDF statistics:
  87 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
