@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 21:57
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  20 DEC 2026 11:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1066,13 +1066,13 @@ File: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png Graphic
 file (type png)
 <use D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra.png>
 Package pdftex.def Info: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/imag
-es/sra.png  used on input line 35.
+es/sra.png  used on input line 34.
 (pdftex.def)             Requested size: 56.90553pt x 56.90553pt.
 [1
 
 {C:/Users/akos/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <D:/4TeX/ITAA-
 Special-HAZMAT-Publications-800-XXXX/images/sra.png>]
-Overfull \hbox (25.98209pt too wide) in paragraph at lines 50--56
+Overfull \hbox (25.98209pt too wide) in paragraph at lines 51--57
  [] 
  []
 
@@ -1120,12 +1120,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [6]
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 119--119
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 125--125
 []|\OT1/cmr/m/n/12 Types| 
  []
 
 
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 137--137
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 144--144
 []|\OT1/cmr/m/n/12 Types| 
  []
 
@@ -1137,37 +1137,37 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [7]
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 155--155
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 162--162
 []|\OT1/cmr/m/n/12 Types| 
  []
 
 
-Overfull \hbox (2.61916pt too wide) in paragraph at lines 164--164
+Overfull \hbox (2.61916pt too wide) in paragraph at lines 171--171
 []|\OT1/cmr/m/n/12 Types| 
  []
 
 
-Overfull \hbox (4.39775pt too wide) in paragraph at lines 165--165
+Overfull \hbox (4.39775pt too wide) in paragraph at lines 172--172
 []|\OT1/cmr/m/n/12 Omni(Combined)| 
  []
 
 
-Overfull \hbox (2.71083pt too wide) in paragraph at lines 165--166
+Overfull \hbox (2.71083pt too wide) in paragraph at lines 172--173
 []|\OT1/cmr/m/n/12 Hi/Lo| 
  []
 
 
-Overfull \hbox (2.71083pt too wide) in paragraph at lines 166--167
+Overfull \hbox (2.71083pt too wide) in paragraph at lines 173--174
 []|\OT1/cmr/m/n/12 Hi/Lo| 
  []
 
 
-Overfull \hbox (2.71083pt too wide) in paragraph at lines 167--168
+Overfull \hbox (2.71083pt too wide) in paragraph at lines 174--175
 []|\OT1/cmr/m/n/12 Hi/Lo| 
  []
 
 
-Overfull \hbox (2.71083pt too wide) in paragraph at lines 168--168
+Overfull \hbox (2.71083pt too wide) in paragraph at lines 175--175
 []|\OT1/cmr/m/n/12 Hi/Lo| 
  []
 
@@ -1193,7 +1193,7 @@ File: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/itaa2.png Graphi
 c file (type png)
 <use D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/itaa2.png>
 Package pdftex.def Info: D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/imag
-es/itaa2.png  used on input line 232.
+es/itaa2.png  used on input line 239.
 (pdftex.def)             Requested size: 142.25475pt x 142.25548pt.
 
 
@@ -1216,7 +1216,7 @@ Package logreq Info: Writing requests to '"Filter regulations".run.xml'.
 Here is how much of TeX's memory you used:
  36516 strings out of 467230
  904904 string characters out of 5417721
- 1845576 words of memory out of 5000000
+ 1847576 words of memory out of 5000000
  65544 multiletter control sequences out of 15000+600000
  636024 words of font info for 66 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -1228,7 +1228,7 @@ pe1/public/amsfonts/cm/cmmi8.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmr1
 1/public/amsfonts/cm/cmr8.pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmsl12.
 pfb><D:/3LaTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><D:/3LaTeX/fonts/type1/
 public/amsfonts/cm/cmtt10.pfb>
-Output written on "Filter regulations.pdf" (10 pages, 692281 bytes).
+Output written on "Filter regulations.pdf" (10 pages, 691549 bytes).
 PDF statistics:
  87 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)

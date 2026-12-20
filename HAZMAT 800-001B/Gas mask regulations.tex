@@ -22,9 +22,10 @@
 
 
 \begin{document}
+	\setlength{\fboxsep}{0pt}
 	\pagestyle{fancy}
 	\fancyhead[L]{ITAA SP HAZ 800-001B}
-	\fancyhead[C]{v1.5.0}
+	\fancyhead[C]{| v1.5.1 |}
 	\renewcommand{\arraystretch}{1.3}
 	\definecolor{main}{rgb}{0.8, 0.9, 0.999}
 	\pagecolor{main}
@@ -36,12 +37,13 @@
 		\begin{figure}[b]
 			\caption*{\rule{\textwidth}{2pt}}
 			\includegraphics[width=2cm, height=2cm]{D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra}
-			\tiny \caption*{| v1.5.0 |}
+			\tiny \caption*{| v1.5.1 |}
 			\vspace*{-2 cm}
 		\end{figure}
 				
 		\newpage
 				
+		\backgroundsetup{contents=Draft,color=red!45, vshift=2cm}
 		\centering \large \textbf{Authority} \\\raggedright \normalsize
 		This publication for the Ruby Mountains Superstructure has been developed by the ITAA in coordinance with the SRA. This guideline is responsible for ensuring proper production and safety standards, including minimum requirements for such equipment, however, this standard may be overridden given proper clearance to do so.
 			
@@ -50,17 +52,19 @@
 		Special HAZMAT Publication 800-001B \\\normalsize
 		\begin{center}
 			\addtolength{\leftskip} {-0.8cm}
-			\begin{tabular}{|c|} \hline
+			\rowcolors{1}{white}{white}
+			\arrayrulecolor{white}
+			\begin{tabular}{|c|} \hline 
 				Certain commercial entities, equipment, or materials may be identified in this document \\ 
 				in order to describe an experimental procedure or concept adequately. \\ 
 				Such identification is not intended to imply recommendation or endorsement by ITAA, \\
 				nor is it intended to imply that the entities, materials, or equipment are \\
 				necessarily the best available for the purpose.\\\hline
-			\end{tabular} \\\-\\
+			\end{tabular}	 \\\-\\
 		\end{center}
 		\textbf{Comments on this publication may be submitted to:} \\
 		the Board of Directors \\ 
-		The Administrator (with permission)\\ \-\\
+		The Administrator (Given permission)\\ \-\\
 				
 		\newpage
 		
@@ -88,10 +92,12 @@
 				- Section 1 provides an introduction to this document, including its background and purpose, and a list of acronyms used herein. \\
 				- Section 2 provides information on basic respirator / SCBA identification. \\
 				- Section 3 describes information on what should be the base main respirator / SCBA types, the size standards of said filter types, and accepted filter casing materials. \\
-				- Section 4 provides other information.
+				- Section 4 provides other information, including proper measuring techniques.
 				
 				
 		\newpage
+				
+			\arrayrulecolor{black}
 				
 			\subsection{Acronyms}
 				\begin{tabular}{|p{2cm} p{10cm}}
@@ -147,7 +153,7 @@
 					\end{tabular}
 					
 				\subsubsection{SCBA Gas Cylinders Chart}
-					Each ----
+					Each ---
 					\begin{tabular}{|p{2cm}||p{8cm}|p{1cm}|p{1.135cm}|}
 						\hline
 						Types & Description & IDC & IDM \\\hline
@@ -172,7 +178,7 @@
 					\end{tabular} \\
 					\small *If the design deviates from these standards, the BoD may be advised in order to evaluate if the respirator is still production-worthy. \normalsize \\ \-\\
 				
-				Do note: Multiple references will be made to this section and its contents in Section 3.1.
+				Do note: Multiple references will be made to this section and its contents in Section 3.1.f 
 		\newpage
 				
 		\section{RsSCBA Types}
@@ -207,6 +213,4 @@
 						\includegraphics[width=5cm, height=5cm]{../images/itaa2}
 						\caption*{TAKE YOUR COGNITIVOL}
 					\end{figure}
-		
-		
 \end{document}

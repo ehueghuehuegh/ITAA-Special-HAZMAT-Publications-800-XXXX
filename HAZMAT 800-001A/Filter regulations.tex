@@ -21,32 +21,33 @@
 \begin{document}
 	\pagestyle{fancy}
 	\fancyhead[L]{ITAA SP HAZ 800-001A}
-	\fancyhead[C]{v2.1.0}
+	\fancyhead[C]{| v2.1.1 |}
 	\renewcommand{\arraystretch}{1.2}
 	\definecolor{main}{rgb}{0.8, 0.9, 0.999}
 	\pagecolor{main}
 	\thispagestyle{empty}
 	{\raggedleft
 	{\large \textbf{ITAA Special HAZMAT Publication 800-001A}}\\\rule{\textwidth}{3pt} \-
-	{\huge \textbf{Guideline for using \\
-	HAZMAT respirator regulation 800-001A}} \- \\ \rule[0pt]{\textwidth}{3pt}}
+	{\huge \textbf{\\ HAZMAT Respirator regulation 800-001A}} \\\-\\ \rule[0pt]{\textwidth}{3pt}}
 	\begin{figure}[b]
 		\caption*{\rule{\textwidth}{2pt}}
 		\includegraphics[width=2cm, height=2cm]{D:/4TeX/ITAA-Special-HAZMAT-Publications-800-XXXX/images/sra}
-		\tiny \caption*{| v2.1.0 |}
+		\tiny \caption*{| v2.1.1 |}
 		\vspace*{-2 cm}
 	\end{figure}
 	
 	\newpage
 	
 	\centering \large \textbf{Authority} \\\raggedright \normalsize
-	This publication for the Ruby Mountains Superstructure has been developed by the ITAA in coordinance with the SRA. This guideline is responsible for ensuring proper production and safety standards, including minimum requirements for such equipment, however, this standard may be overridden given proper clearance to do so.
+	This publication for the Ruby Mountains Superstructure has been developed by the ITAA in coordinance with the SRA. This regulation is responsible for ensuring proper production and safety standards, including minimum requirements for such equipment, however, this standard may be overridden given proper clearance to do so.
 	
 	Nothing in this publication shall be released to the general public, as it is confidential. \\ \-\vfill 
 	\centering \large Institution for Technological Action and Advocacy \\
 	Special HAZMAT Publication 800-001A \\\normalsize
 	\begin{center}
 	\addtolength{\leftskip} {-0.8cm}
+	\rowcolors{1}{white}{white}
+	\arrayrulecolor{white}
 	\begin{tabular}{|c|} \hline
 		Certain commercial entities, equipment, or materials may be identified in this document \\ 
 		in order to describe an experimental procedure or concept adequately. \\ 
@@ -62,13 +63,13 @@
 	\newpage
 	
 	\centering \large \textbf{Abstract} \\\raggedright \normalsize \-\\
-	This regulation document is intended to serve hazmat units within the Superstructure, and to adapt to newer technologies now available, along with increased relative safety standards. This Special Publication (SP) is the first one of its kind, but will be iterated on.\\ \-\\\mbox{ }
+	This regulation document is intended to serve hazmat units within the Superstructure, and to adapt to newer technologies now available, along with relatively increased safety standards. This Special Publication (SP) is the first one of its kind, but will be iterated on.\\ \-\\\mbox{ }
 	
 	\centering \large \textbf{Keywords} \\\raggedright \normalsize \-\\
-	confidentiality; critical infrastructure; Administrative directives; mandates; policy; standards; confidential. \\ \-\\\mbox{ }
+	confidentiality; critical infrastructure; administrative directives; mandates; policy; standards; confidential; ITAA; SRA. \\ \-\\\mbox{ }
 	
 	\centering \large \textbf{Acknowledgments} \\\raggedright \normalsize \-\\
-	The author wishes to thank those colleagues who ensured this regulation didn't sink miles below standard. The author also wishes to  gratefully acknowledge and appreciate the many comments from the public and private sectors whose 'thoughtful' and 'constructive' comments improved the quality and usefulness of this publication.
+	The author wishes to thank those colleagues whose contributions ensured that this regulation met the highest standards. The author also wishes to  gratefully acknowledge and appreciate the many comments from the public and private sectors whose thoughtful and constructive comments improved the quality and usefulness of this publication.
 	
 	\newpage
 	
@@ -78,13 +79,17 @@
 	
 	\section{INTRODUCTION}	
 		\subsection{Background and Purpose}
-			HAZMAT publications of the Institute for Technological Action and Advocacy (ITAA) provide guidance regarding equipment usage, manufacturing requirements, situation control, and what to use in said situations. \\
-			This document provides basic guidance on how to identify what filter should be used in HAZMAT situations where SCBA equipment is either unavailable or not required, along with other information regarding filter construction, proper usage, and traits. \\
+			HAZMAT publications of the Institute for Technological Action and Advocacy (ITAA) provide guidance and minimum requirements regarding equipment usage, manufacturing, situation control, and what to use in situations where HAZMAT equipment is required (e.g.: Specimen breaches, Chemical spills). \\\-\\
+			This document provides the requirements on how to identify what filters, 
+			should they be used in HAZMAT situations where SCBA equipment is either unavailable or not required, along with other information regarding filter construction, proper usage, and traits. \\
 		\subsection{Document Organization}
 			- Section 1 provides an introduction to this document, including its background and purpose, and a list of acronyms used herein. \\
 			- Section 2 provides information on basic filter identification. \\
 			- Section 3 describes information on what should be the base main filter types, the size standards of said filter types, and accepted filter casing materials. \\
 			- Section 4 provides other information.
+			
+		\arrayrulecolor{black}
+		
 		\subsection{Acronyms}
 			\begin{tabular}{|p{2cm} p{10cm}}
 				ITAA & Institution for Technological Action and Advocacy \\
@@ -92,9 +97,9 @@
 				BoD & Board of Directors \\
 				HAZMAT & Hazardous-Materials \\
 				SCBA & Self-Contained Breathing Apparatus \\
-				ppm & parts per million \\
+				ppm & Parts per million \\
 				SP & Special Publication \\
-				v/v & volume per volume \\
+				v/v & Volume per volume \\
 				IS & Inserts Chart \\
 				IEC & Insert Efficiency Chart \\
 				SD & Short Duration \\
@@ -103,6 +108,7 @@
 				XHD & Extra-High Duration \\
 				Hi & High \\
 				Lo & Low \\
+				Insert & Filtration media \\
 			\end{tabular}
 			
 			
@@ -113,7 +119,7 @@
 		of the main filter insert types.
 		\subsection{Filter Trait Charts}
 			\subsubsection{Inserts Chart}
-				Each insert can be applied into a filter, be it one or more.
+				Inserts may be put in any order, as long as they abide the standards.*
 				\begin{tabular}{|p{1cm}||p{10cm}|p{1.57cm}|}
 					\hline
 					Types & Description & Colors \\\hline
@@ -128,9 +134,10 @@
 					RK & Radioactive iodine, including radioactive methyl iodine. & \cellcolor[HTML]{E96000} \\
 					P & Particulates.$^{[2]}$ & \cellcolor[HTML]{424242} \\\hline
 				\end{tabular} \-\\
+				*Do note that the Particulate filter insert must come before all inserts.
 			\subsubsection{Insert Efficiency Chart}
 				Filtration efficiency ranges from 1-5, 5 being the best and 1 the worst. \\
-				Each filter insert can have its own filtering efficiency, \\
+				Each filter insert may have its own filtering efficiency, \\
 				be it to reduce complexity / cost or conserve space.
 				\begin{tabular}{|p{1cm}||p{4cm}|p{7.57cm}|}
 					\hline
@@ -147,9 +154,9 @@
 			
 	\newpage
 			
-	\section{Main filter types} \-\\
-		\subsection{Main Filter Types}
-			\subsubsection{Main Filter Duration Chart*}
+	\section{Main Filter Types} \-\\
+		\subsection{Filter Types}
+			\subsubsection{Filter Duration Chart*}
 				\begin{tabular}{|p{1cm}||p{8.44cm}|p{3cm}|}
 					\hline
 					Types & Durations & Avg. Durations \\\hline
@@ -158,7 +165,7 @@
 					HD & 8H(High-exposure) - 30H(Low-exposure) & ~19 Hours \\
 					XHD & 12H(High-exposure) - 60H(Low-exposure) & ~36 Hours \\\hline
 				\end{tabular} \\ \-\\
-			\subsubsection{Main Filter Type Chart}
+			\subsubsection{Filter Type Chart}
 				\begin{tabular}{|p{3cm}||p{8.44cm}|p{1cm}|}
 					\hline
 					Types & Traits & Types \\\hline
@@ -167,9 +174,10 @@
 					Particulate & P-type and B-type inserts only. & Hi/Lo \\
 					Vapour & May contain all inserts excluding RK-type. & Hi/Lo \\\hline	
 				\end{tabular} \\ \-\\
-				\small *Do note that these are the expected durations, and can be exceeded, however if the design falls short of these standards, the BoD may be advised in order to evaluate if the respirator is still production-worthy. \normalsize \\ \-\\	
-		\subsection{Main Filter Parameters}
-			Large filters (above diameter*10) are to be connected to a hose connecting to both the respirator and filter, to be stored inside a suitable container  \\
+				\small *Do note that these are the expected durations, and can be exceeded. \\
+				If the design falls short of these standards, the BoD may be advised in order to evaluate if the respirator filter is still production-worthy. \normalsize \\ \-\\	
+		\subsection{Filter Parameters}
+			Large filters (seen in page 9) shall be attached to a hose connecting to both the respirator and filter, to be stored inside a suitable container  \\
 			(e.g.: Filter pouches). \\ \-\\
 			\subsubsection{Sizes \& Casings Chart}
 				\begin{tabular}{|p{4cm}||p{3cm}|p{5.45cm}|}
@@ -204,13 +212,13 @@
 					Hi-Vapour[XHD] & 12(cm)x25(cm) & Nomex / Titanium Blend \\
 					Lo-Vapour[XHD] & 10(cm)x25(cm) & Nomex / Titanium Blend \\\hline
 				\end{tabular} \\\-\\
-				\small Format is as following: Radius(cm/mm) x length(cm). \\
+				\small Format is as following: Radius(cm) x length(cm). \\
 				Other filter casing sizes \& materials can be discussed with the BoD.
 			
 	\newpage
 			
 	\section{Other}\-\\
-		Inspired by EN 2016/425 | please don't print this, will make your printer get a stroke
+		Inspired by EN 2016/425, and EN1822. Glory to the ITAA.
 		\subsection{Copyright}
 		These fictional fan documents of the White Knuckle universe may not be:
 		redistributed, changed or used for commercially without explicit permission 
@@ -222,8 +230,7 @@
 				\url{https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175A.pdf}i (helped in document construction, also borrowed some text to reformat)
 				\url{https://whiteknuckle.miraheze.org/wiki/White_Knuckle_Wiki} (bery goodies game, go play it, this is a fan-document for wuckle anyways) \\
 			\subsubsection{Credits}
-				lizuwubeth (xmatyo5) | [Critic] \\
-				Wold (wold123) | [Moral Help] \\
+				Wold (wold123) | [Quality Assurance] \\
 				JB-20 (joyousbicycle20) | [Quality Assurance] \\
 				gkugfk3 (gkugfk3) | [Quality Assurance] \\
 				wuckle community | [Quality Assurance] \\
