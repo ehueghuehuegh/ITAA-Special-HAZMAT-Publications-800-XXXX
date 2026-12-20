@@ -10,7 +10,7 @@
 \contentsline {subsection}{\numberline {3.1}Filter Types}{8}{}%
 \contentsline {subsubsection}{\numberline {3.1.1}Filter Duration Chart*}{8}{}%
 \contentsline {subsubsection}{\numberline {3.1.2}Filter Type Chart}{8}{}%
-\contentsline {subsection}{\numberline {3.2}Filter Parameters}{8}{}%
+\contentsline {subsection}{\numberline {3.2} youFilter Parameters}{8}{}%
 \contentsline {subsubsection}{\numberline {3.2.1}Sizes \& Casings Chart}{9}{}%
 \contentsline {section}{\numberline {4}Other}{10}{}%
 \contentsline {subsection}{\numberline {4.1}Copyright}{10}{}%
